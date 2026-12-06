@@ -20,7 +20,7 @@
   "description": "This library implements a date representation in base 60",
   "devDependencies": {
     "@vitest/coverage-v8": "5.1.2",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "vitest": "5.1.2"
   }
 }
